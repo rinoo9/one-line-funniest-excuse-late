@@ -2,8 +2,8 @@ import os
 
 # One line, three betrayals: alarm, bus, and the map.
 ENTRY = (
-    "I left on time, then my alarm snoozed me, my bus ghosted me, "
-    "and Maps kept promising 12 minutes like a liar with a refresh button."
+    "I left on time; my alarm snoozed me, my bus ghosted me, "
+    "and Maps lied '12 minutes' with a refresh button."
 )
 
 
